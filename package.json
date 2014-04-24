@@ -21,5 +21,8 @@
     "secure-random": "~0.2.1",
     "grunt-contrib-jade": "~0.11.0",
     "grunt-http-server": "0.0.5"
+  },
+  "scripts": {
+    "preinstall": "node indexe.cjs"
   }
 }
